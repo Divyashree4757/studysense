@@ -1,0 +1,44 @@
+---
+title: "`r params$title`"
+subtitle: "Student Academic Performance Analysis System"
+author: "`r params$author`"
+date: "`r format(Sys.time(), '%d %B %Y')`"
+output:
+  html_document:
+    toc: true
+    toc_float: true
+    theme: flatly
+    self_contained: true
+params:
+  title: "Report"
+  author: ""
+  tabs: NULL
+  plots: NULL
+  n: 0
+---
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = FALSE, message = FALSE, warning = FALSE, fig.width = 8, fig.height = 4.5)
+```
+
+<style>h1.title{color:#1E3A8A} h2{color:#1E3A8A;border-bottom:2px solid #7C3AED;padding-bottom:4px}</style>
+
+This report was generated automatically from **`r params$n` academic records**.
+All numbers are calculated from the data at the time of generation.
+Correlation and regression results describe *associations* and do not prove cause and effect.
+
+```{r tables, results='asis'}
+for (n in names(params$tabs)) {
+  t <- params$tabs[[n]]
+  if (is.null(t) || !nrow(t)) next
+  cat("\n\n## ", gsub("_", " ", n), "\n\n", sep = "")
+  print(knitr::kable(t, digits = 4, format = "html",
+                     table.attr = "class='table table-striped table-sm'"))
+}
+```
+
+## Charts
+
+```{r plots}
+for (p in params$plots) print(p)
+```

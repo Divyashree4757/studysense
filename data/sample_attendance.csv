@@ -1,0 +1,751 @@
+"Student_ID","Subject","Classes_Held","Classes_Attended"
+"STU001","Computer Networks",46,40
+"STU001","Database Management Systems",44,35
+"STU001","Software Engineering",42,35
+"STU001","Theory of Computation",40,34
+"STU001","R Programming Lab",24,22
+"STU002","Computer Networks",46,44
+"STU002","Database Management Systems",44,44
+"STU002","Software Engineering",42,40
+"STU002","Theory of Computation",40,40
+"STU002","R Programming Lab",24,22
+"STU003","Computer Networks",46,40
+"STU003","Database Management Systems",44,32
+"STU003","Software Engineering",42,29
+"STU003","Theory of Computation",40,33
+"STU003","R Programming Lab",24,19
+"STU004","Computer Networks",46,37
+"STU004","Database Management Systems",44,35
+"STU004","Software Engineering",42,34
+"STU004","Theory of Computation",40,33
+"STU004","R Programming Lab",24,20
+"STU005","Computer Networks",46,41
+"STU005","Database Management Systems",44,44
+"STU005","Software Engineering",42,41
+"STU005","Theory of Computation",40,34
+"STU005","R Programming Lab",24,21
+"STU006","Computer Networks",46,36
+"STU006","Database Management Systems",44,30
+"STU006","Software Engineering",42,31
+"STU006","Theory of Computation",40,25
+"STU006","R Programming Lab",24,15
+"STU007","Computer Networks",46,46
+"STU007","Database Management Systems",44,38
+"STU007","Software Engineering",42,36
+"STU007","Theory of Computation",40,40
+"STU007","R Programming Lab",24,23
+"STU008","Computer Networks",46,39
+"STU008","Database Management Systems",44,32
+"STU008","Software Engineering",42,34
+"STU008","Theory of Computation",40,31
+"STU008","R Programming Lab",24,17
+"STU009","Computer Networks",46,31
+"STU009","Database Management Systems",44,34
+"STU009","Software Engineering",42,28
+"STU009","Theory of Computation",40,30
+"STU009","R Programming Lab",24,16
+"STU010","Computer Networks",46,34
+"STU010","Database Management Systems",44,33
+"STU010","Software Engineering",42,28
+"STU010","Theory of Computation",40,34
+"STU010","R Programming Lab",24,19
+"STU011","Computer Networks",46,46
+"STU011","Database Management Systems",44,39
+"STU011","Software Engineering",42,42
+"STU011","Theory of Computation",40,34
+"STU011","R Programming Lab",24,22
+"STU012","Computer Networks",46,30
+"STU012","Database Management Systems",44,29
+"STU012","Software Engineering",42,25
+"STU012","Theory of Computation",40,28
+"STU012","R Programming Lab",24,14
+"STU013","Computer Networks",46,35
+"STU013","Database Management Systems",44,35
+"STU013","Software Engineering",42,31
+"STU013","Theory of Computation",40,31
+"STU013","R Programming Lab",24,19
+"STU014","Computer Networks",46,46
+"STU014","Database Management Systems",44,39
+"STU014","Software Engineering",42,35
+"STU014","Theory of Computation",40,40
+"STU014","R Programming Lab",24,21
+"STU015","Computer Networks",46,46
+"STU015","Database Management Systems",44,44
+"STU015","Software Engineering",42,40
+"STU015","Theory of Computation",40,40
+"STU015","R Programming Lab",24,24
+"STU016","Computer Networks",46,30
+"STU016","Database Management Systems",44,32
+"STU016","Software Engineering",42,27
+"STU016","Theory of Computation",40,24
+"STU016","R Programming Lab",24,15
+"STU017","Computer Networks",46,46
+"STU017","Database Management Systems",44,42
+"STU017","Software Engineering",42,37
+"STU017","Theory of Computation",40,37
+"STU017","R Programming Lab",24,24
+"STU018","Computer Networks",46,41
+"STU018","Database Management Systems",44,34
+"STU018","Software Engineering",42,36
+"STU018","Theory of Computation",40,35
+"STU018","R Programming Lab",24,19
+"STU019","Computer Networks",46,42
+"STU019","Database Management Systems",44,41
+"STU019","Software Engineering",42,41
+"STU019","Theory of Computation",40,38
+"STU019","R Programming Lab",24,21
+"STU020","Computer Networks",46,31
+"STU020","Database Management Systems",44,28
+"STU020","Software Engineering",42,27
+"STU020","Theory of Computation",40,28
+"STU020","R Programming Lab",24,20
+"STU021","Computer Networks",46,34
+"STU021","Database Management Systems",44,34
+"STU021","Software Engineering",42,31
+"STU021","Theory of Computation",40,34
+"STU021","R Programming Lab",24,19
+"STU022","Computer Networks",46,32
+"STU022","Database Management Systems",44,28
+"STU022","Software Engineering",42,34
+"STU022","Theory of Computation",40,26
+"STU022","R Programming Lab",24,18
+"STU023","Computer Networks",46,35
+"STU023","Database Management Systems",44,29
+"STU023","Software Engineering",42,29
+"STU023","Theory of Computation",40,27
+"STU023","R Programming Lab",24,15
+"STU024","Computer Networks",46,35
+"STU024","Database Management Systems",44,34
+"STU024","Software Engineering",42,34
+"STU024","Theory of Computation",40,30
+"STU024","R Programming Lab",24,20
+"STU025","Computer Networks",46,37
+"STU025","Database Management Systems",44,34
+"STU025","Software Engineering",42,31
+"STU025","Theory of Computation",40,34
+"STU025","R Programming Lab",24,22
+"STU026","Computer Networks",46,38
+"STU026","Database Management Systems",44,41
+"STU026","Software Engineering",42,40
+"STU026","Theory of Computation",40,34
+"STU026","R Programming Lab",24,23
+"STU027","Computer Networks",46,41
+"STU027","Database Management Systems",44,36
+"STU027","Software Engineering",42,37
+"STU027","Theory of Computation",40,28
+"STU027","R Programming Lab",24,19
+"STU028","Computer Networks",46,36
+"STU028","Database Management Systems",44,32
+"STU028","Software Engineering",42,34
+"STU028","Theory of Computation",40,32
+"STU028","R Programming Lab",24,17
+"STU029","Computer Networks",46,29
+"STU029","Database Management Systems",44,34
+"STU029","Software Engineering",42,27
+"STU029","Theory of Computation",40,28
+"STU029","R Programming Lab",24,15
+"STU030","Computer Networks",46,43
+"STU030","Database Management Systems",44,44
+"STU030","Software Engineering",42,36
+"STU030","Theory of Computation",40,37
+"STU030","R Programming Lab",24,24
+"STU031","Computer Networks",46,36
+"STU031","Database Management Systems",44,34
+"STU031","Software Engineering",42,34
+"STU031","Theory of Computation",40,31
+"STU031","R Programming Lab",24,19
+"STU032","Computer Networks",46,26
+"STU032","Database Management Systems",44,33
+"STU032","Software Engineering",42,25
+"STU032","Theory of Computation",40,24
+"STU032","R Programming Lab",24,16
+"STU033","Computer Networks",46,46
+"STU033","Database Management Systems",44,41
+"STU033","Software Engineering",42,41
+"STU033","Theory of Computation",40,39
+"STU033","R Programming Lab",24,24
+"STU034","Computer Networks",46,31
+"STU034","Database Management Systems",44,31
+"STU034","Software Engineering",42,28
+"STU034","Theory of Computation",40,33
+"STU034","R Programming Lab",24,15
+"STU035","Computer Networks",46,30
+"STU035","Database Management Systems",44,31
+"STU035","Software Engineering",42,30
+"STU035","Theory of Computation",40,24
+"STU035","R Programming Lab",24,19
+"STU036","Computer Networks",46,31
+"STU036","Database Management Systems",44,31
+"STU036","Software Engineering",42,30
+"STU036","Theory of Computation",40,29
+"STU036","R Programming Lab",24,15
+"STU037","Computer Networks",46,36
+"STU037","Database Management Systems",44,33
+"STU037","Software Engineering",42,32
+"STU037","Theory of Computation",40,33
+"STU037","R Programming Lab",24,20
+"STU038","Computer Networks",46,34
+"STU038","Database Management Systems",44,29
+"STU038","Software Engineering",42,30
+"STU038","Theory of Computation",40,26
+"STU038","R Programming Lab",24,19
+"STU039","Computer Networks",46,37
+"STU039","Database Management Systems",44,37
+"STU039","Software Engineering",42,38
+"STU039","Theory of Computation",40,29
+"STU039","R Programming Lab",24,22
+"STU040","Computer Networks",46,34
+"STU040","Database Management Systems",44,30
+"STU040","Software Engineering",42,32
+"STU040","Theory of Computation",40,29
+"STU040","R Programming Lab",24,17
+"STU041","Computer Networks",46,37
+"STU041","Database Management Systems",44,33
+"STU041","Software Engineering",42,34
+"STU041","Theory of Computation",40,28
+"STU041","R Programming Lab",24,18
+"STU042","Computer Networks",46,39
+"STU042","Database Management Systems",44,36
+"STU042","Software Engineering",42,33
+"STU042","Theory of Computation",40,31
+"STU042","R Programming Lab",24,20
+"STU043","Computer Networks",46,44
+"STU043","Database Management Systems",44,43
+"STU043","Software Engineering",42,42
+"STU043","Theory of Computation",40,39
+"STU043","R Programming Lab",24,21
+"STU044","Computer Networks",46,45
+"STU044","Database Management Systems",44,44
+"STU044","Software Engineering",42,42
+"STU044","Theory of Computation",40,39
+"STU044","R Programming Lab",24,23
+"STU045","Computer Networks",46,33
+"STU045","Database Management Systems",44,28
+"STU045","Software Engineering",42,25
+"STU045","Theory of Computation",40,26
+"STU045","R Programming Lab",24,17
+"STU046","Computer Networks",46,46
+"STU046","Database Management Systems",44,44
+"STU046","Software Engineering",42,42
+"STU046","Theory of Computation",40,38
+"STU046","R Programming Lab",24,24
+"STU047","Computer Networks",46,42
+"STU047","Database Management Systems",44,41
+"STU047","Software Engineering",42,42
+"STU047","Theory of Computation",40,40
+"STU047","R Programming Lab",24,24
+"STU048","Computer Networks",46,37
+"STU048","Database Management Systems",44,33
+"STU048","Software Engineering",42,34
+"STU048","Theory of Computation",40,31
+"STU048","R Programming Lab",24,19
+"STU049","Computer Networks",46,46
+"STU049","Database Management Systems",44,43
+"STU049","Software Engineering",42,42
+"STU049","Theory of Computation",40,40
+"STU049","R Programming Lab",24,23
+"STU050","Computer Networks",46,35
+"STU050","Database Management Systems",44,27
+"STU050","Software Engineering",42,28
+"STU050","Theory of Computation",40,32
+"STU050","R Programming Lab",24,18
+"STU051","Computer Networks",46,34
+"STU051","Database Management Systems",44,40
+"STU051","Software Engineering",42,39
+"STU051","Theory of Computation",40,35
+"STU051","R Programming Lab",24,21
+"STU052","Computer Networks",46,37
+"STU052","Database Management Systems",44,35
+"STU052","Software Engineering",42,31
+"STU052","Theory of Computation",40,31
+"STU052","R Programming Lab",24,18
+"STU053","Computer Networks",46,35
+"STU053","Database Management Systems",44,34
+"STU053","Software Engineering",42,32
+"STU053","Theory of Computation",40,28
+"STU053","R Programming Lab",24,19
+"STU054","Computer Networks",46,34
+"STU054","Database Management Systems",44,39
+"STU054","Software Engineering",42,33
+"STU054","Theory of Computation",40,37
+"STU054","R Programming Lab",24,19
+"STU055","Computer Networks",46,34
+"STU055","Database Management Systems",44,34
+"STU055","Software Engineering",42,38
+"STU055","Theory of Computation",40,32
+"STU055","R Programming Lab",24,18
+"STU056","Computer Networks",46,39
+"STU056","Database Management Systems",44,35
+"STU056","Software Engineering",42,32
+"STU056","Theory of Computation",40,32
+"STU056","R Programming Lab",24,21
+"STU057","Computer Networks",46,46
+"STU057","Database Management Systems",44,44
+"STU057","Software Engineering",42,38
+"STU057","Theory of Computation",40,39
+"STU057","R Programming Lab",24,23
+"STU058","Computer Networks",46,33
+"STU058","Database Management Systems",44,32
+"STU058","Software Engineering",42,29
+"STU058","Theory of Computation",40,28
+"STU058","R Programming Lab",24,17
+"STU059","Computer Networks",46,35
+"STU059","Database Management Systems",44,37
+"STU059","Software Engineering",42,35
+"STU059","Theory of Computation",40,30
+"STU059","R Programming Lab",24,18
+"STU060","Computer Networks",46,41
+"STU060","Database Management Systems",44,36
+"STU060","Software Engineering",42,40
+"STU060","Theory of Computation",40,33
+"STU060","R Programming Lab",24,21
+"STU061","Computer Networks",46,34
+"STU061","Database Management Systems",44,33
+"STU061","Software Engineering",42,37
+"STU061","Theory of Computation",40,31
+"STU061","R Programming Lab",24,19
+"STU062","Computer Networks",46,31
+"STU062","Database Management Systems",44,27
+"STU062","Software Engineering",42,30
+"STU062","Theory of Computation",40,27
+"STU062","R Programming Lab",24,16
+"STU063","Computer Networks",46,35
+"STU063","Database Management Systems",44,39
+"STU063","Software Engineering",42,32
+"STU063","Theory of Computation",40,29
+"STU063","R Programming Lab",24,19
+"STU064","Computer Networks",46,39
+"STU064","Database Management Systems",44,42
+"STU064","Software Engineering",42,42
+"STU064","Theory of Computation",40,38
+"STU064","R Programming Lab",24,23
+"STU065","Computer Networks",46,40
+"STU065","Database Management Systems",44,33
+"STU065","Software Engineering",42,36
+"STU065","Theory of Computation",40,30
+"STU065","R Programming Lab",24,19
+"STU066","Computer Networks",46,41
+"STU066","Database Management Systems",44,41
+"STU066","Software Engineering",42,38
+"STU066","Theory of Computation",40,36
+"STU066","R Programming Lab",24,24
+"STU067","Computer Networks",46,39
+"STU067","Database Management Systems",44,34
+"STU067","Software Engineering",42,28
+"STU067","Theory of Computation",40,34
+"STU067","R Programming Lab",24,19
+"STU068","Computer Networks",46,46
+"STU068","Database Management Systems",44,44
+"STU068","Software Engineering",42,41
+"STU068","Theory of Computation",40,39
+"STU068","R Programming Lab",24,22
+"STU069","Computer Networks",46,34
+"STU069","Database Management Systems",44,33
+"STU069","Software Engineering",42,33
+"STU069","Theory of Computation",40,31
+"STU069","R Programming Lab",24,17
+"STU070","Computer Networks",46,44
+"STU070","Database Management Systems",44,40
+"STU070","Software Engineering",42,39
+"STU070","Theory of Computation",40,37
+"STU070","R Programming Lab",24,23
+"STU071","Computer Networks",46,41
+"STU071","Database Management Systems",44,39
+"STU071","Software Engineering",42,38
+"STU071","Theory of Computation",40,32
+"STU071","R Programming Lab",24,22
+"STU072","Computer Networks",46,38
+"STU072","Database Management Systems",44,35
+"STU072","Software Engineering",42,36
+"STU072","Theory of Computation",40,31
+"STU072","R Programming Lab",24,19
+"STU073","Computer Networks",46,38
+"STU073","Database Management Systems",44,37
+"STU073","Software Engineering",42,41
+"STU073","Theory of Computation",40,33
+"STU073","R Programming Lab",24,18
+"STU074","Computer Networks",46,38
+"STU074","Database Management Systems",44,35
+"STU074","Software Engineering",42,38
+"STU074","Theory of Computation",40,35
+"STU074","R Programming Lab",24,17
+"STU075","Computer Networks",46,29
+"STU075","Database Management Systems",44,33
+"STU075","Software Engineering",42,32
+"STU075","Theory of Computation",40,24
+"STU075","R Programming Lab",24,17
+"STU076","Computer Networks",46,38
+"STU076","Database Management Systems",44,37
+"STU076","Software Engineering",42,34
+"STU076","Theory of Computation",40,33
+"STU076","R Programming Lab",24,16
+"STU077","Computer Networks",46,37
+"STU077","Database Management Systems",44,33
+"STU077","Software Engineering",42,33
+"STU077","Theory of Computation",40,38
+"STU077","R Programming Lab",24,19
+"STU078","Computer Networks",46,39
+"STU078","Database Management Systems",44,39
+"STU078","Software Engineering",42,37
+"STU078","Theory of Computation",40,28
+"STU078","R Programming Lab",24,18
+"STU079","Computer Networks",46,43
+"STU079","Database Management Systems",44,42
+"STU079","Software Engineering",42,42
+"STU079","Theory of Computation",40,32
+"STU079","R Programming Lab",24,23
+"STU080","Computer Networks",46,34
+"STU080","Database Management Systems",44,37
+"STU080","Software Engineering",42,32
+"STU080","Theory of Computation",40,30
+"STU080","R Programming Lab",24,14
+"STU081","Computer Networks",46,42
+"STU081","Database Management Systems",44,35
+"STU081","Software Engineering",42,34
+"STU081","Theory of Computation",40,33
+"STU081","R Programming Lab",24,21
+"STU082","Computer Networks",46,24
+"STU082","Database Management Systems",44,33
+"STU082","Software Engineering",42,30
+"STU082","Theory of Computation",40,28
+"STU082","R Programming Lab",24,17
+"STU083","Computer Networks",46,44
+"STU083","Database Management Systems",44,39
+"STU083","Software Engineering",42,33
+"STU083","Theory of Computation",40,32
+"STU083","R Programming Lab",24,22
+"STU084","Computer Networks",46,40
+"STU084","Database Management Systems",44,36
+"STU084","Software Engineering",42,34
+"STU084","Theory of Computation",40,35
+"STU084","R Programming Lab",24,20
+"STU085","Computer Networks",46,39
+"STU085","Database Management Systems",44,39
+"STU085","Software Engineering",42,34
+"STU085","Theory of Computation",40,34
+"STU085","R Programming Lab",24,22
+"STU086","Computer Networks",46,34
+"STU086","Database Management Systems",44,29
+"STU086","Software Engineering",42,28
+"STU086","Theory of Computation",40,31
+"STU086","R Programming Lab",24,18
+"STU087","Computer Networks",46,31
+"STU087","Database Management Systems",44,29
+"STU087","Software Engineering",42,28
+"STU087","Theory of Computation",40,28
+"STU087","R Programming Lab",24,17
+"STU088","Computer Networks",46,35
+"STU088","Database Management Systems",44,37
+"STU088","Software Engineering",42,34
+"STU088","Theory of Computation",40,35
+"STU088","R Programming Lab",24,18
+"STU089","Computer Networks",46,43
+"STU089","Database Management Systems",44,44
+"STU089","Software Engineering",42,40
+"STU089","Theory of Computation",40,40
+"STU089","R Programming Lab",24,20
+"STU090","Computer Networks",46,31
+"STU090","Database Management Systems",44,30
+"STU090","Software Engineering",42,25
+"STU090","Theory of Computation",40,25
+"STU090","R Programming Lab",24,16
+"STU091","Computer Networks",46,24
+"STU091","Database Management Systems",44,26
+"STU091","Software Engineering",42,30
+"STU091","Theory of Computation",40,25
+"STU091","R Programming Lab",24,16
+"STU092","Computer Networks",46,38
+"STU092","Database Management Systems",44,31
+"STU092","Software Engineering",42,33
+"STU092","Theory of Computation",40,29
+"STU092","R Programming Lab",24,17
+"STU093","Computer Networks",46,32
+"STU093","Database Management Systems",44,32
+"STU093","Software Engineering",42,25
+"STU093","Theory of Computation",40,25
+"STU093","R Programming Lab",24,17
+"STU094","Computer Networks",46,35
+"STU094","Database Management Systems",44,38
+"STU094","Software Engineering",42,35
+"STU094","Theory of Computation",40,35
+"STU094","R Programming Lab",24,18
+"STU095","Computer Networks",46,46
+"STU095","Database Management Systems",44,37
+"STU095","Software Engineering",42,39
+"STU095","Theory of Computation",40,30
+"STU095","R Programming Lab",24,20
+"STU096","Computer Networks",46,42
+"STU096","Database Management Systems",44,41
+"STU096","Software Engineering",42,41
+"STU096","Theory of Computation",40,38
+"STU096","R Programming Lab",24,24
+"STU097","Computer Networks",46,37
+"STU097","Database Management Systems",44,35
+"STU097","Software Engineering",42,30
+"STU097","Theory of Computation",40,31
+"STU097","R Programming Lab",24,20
+"STU098","Computer Networks",46,39
+"STU098","Database Management Systems",44,38
+"STU098","Software Engineering",42,37
+"STU098","Theory of Computation",40,37
+"STU098","R Programming Lab",24,21
+"STU099","Computer Networks",46,40
+"STU099","Database Management Systems",44,36
+"STU099","Software Engineering",42,38
+"STU099","Theory of Computation",40,35
+"STU099","R Programming Lab",24,23
+"STU100","Computer Networks",46,40
+"STU100","Database Management Systems",44,39
+"STU100","Software Engineering",42,37
+"STU100","Theory of Computation",40,36
+"STU100","R Programming Lab",24,19
+"STU101","Computer Networks",46,41
+"STU101","Database Management Systems",44,36
+"STU101","Software Engineering",42,31
+"STU101","Theory of Computation",40,36
+"STU101","R Programming Lab",24,21
+"STU102","Computer Networks",46,35
+"STU102","Database Management Systems",44,38
+"STU102","Software Engineering",42,30
+"STU102","Theory of Computation",40,29
+"STU102","R Programming Lab",24,18
+"STU103","Computer Networks",46,38
+"STU103","Database Management Systems",44,40
+"STU103","Software Engineering",42,34
+"STU103","Theory of Computation",40,35
+"STU103","R Programming Lab",24,20
+"STU104","Computer Networks",46,45
+"STU104","Database Management Systems",44,43
+"STU104","Software Engineering",42,41
+"STU104","Theory of Computation",40,35
+"STU104","R Programming Lab",24,21
+"STU105","Computer Networks",46,46
+"STU105","Database Management Systems",44,38
+"STU105","Software Engineering",42,38
+"STU105","Theory of Computation",40,33
+"STU105","R Programming Lab",24,19
+"STU106","Computer Networks",46,23
+"STU106","Database Management Systems",44,26
+"STU106","Software Engineering",42,26
+"STU106","Theory of Computation",40,26
+"STU106","R Programming Lab",24,13
+"STU107","Computer Networks",46,44
+"STU107","Database Management Systems",44,37
+"STU107","Software Engineering",42,38
+"STU107","Theory of Computation",40,35
+"STU107","R Programming Lab",24,23
+"STU108","Computer Networks",46,38
+"STU108","Database Management Systems",44,32
+"STU108","Software Engineering",42,32
+"STU108","Theory of Computation",40,34
+"STU108","R Programming Lab",24,17
+"STU109","Computer Networks",46,38
+"STU109","Database Management Systems",44,38
+"STU109","Software Engineering",42,37
+"STU109","Theory of Computation",40,34
+"STU109","R Programming Lab",24,21
+"STU110","Computer Networks",46,30
+"STU110","Database Management Systems",44,36
+"STU110","Software Engineering",42,31
+"STU110","Theory of Computation",40,31
+"STU110","R Programming Lab",24,19
+"STU111","Computer Networks",46,39
+"STU111","Database Management Systems",44,38
+"STU111","Software Engineering",42,41
+"STU111","Theory of Computation",40,35
+"STU111","R Programming Lab",24,20
+"STU112","Computer Networks",46,42
+"STU112","Database Management Systems",44,40
+"STU112","Software Engineering",42,36
+"STU112","Theory of Computation",40,40
+"STU112","R Programming Lab",24,21
+"STU113","Computer Networks",46,38
+"STU113","Database Management Systems",44,34
+"STU113","Software Engineering",42,30
+"STU113","Theory of Computation",40,33
+"STU113","R Programming Lab",24,19
+"STU114","Computer Networks",46,38
+"STU114","Database Management Systems",44,41
+"STU114","Software Engineering",42,37
+"STU114","Theory of Computation",40,34
+"STU114","R Programming Lab",24,22
+"STU115","Computer Networks",46,39
+"STU115","Database Management Systems",44,38
+"STU115","Software Engineering",42,35
+"STU115","Theory of Computation",40,30
+"STU115","R Programming Lab",24,21
+"STU116","Computer Networks",46,39
+"STU116","Database Management Systems",44,41
+"STU116","Software Engineering",42,39
+"STU116","Theory of Computation",40,38
+"STU116","R Programming Lab",24,22
+"STU117","Computer Networks",46,41
+"STU117","Database Management Systems",44,36
+"STU117","Software Engineering",42,33
+"STU117","Theory of Computation",40,28
+"STU117","R Programming Lab",24,19
+"STU118","Computer Networks",46,46
+"STU118","Database Management Systems",44,44
+"STU118","Software Engineering",42,42
+"STU118","Theory of Computation",40,40
+"STU118","R Programming Lab",24,24
+"STU119","Computer Networks",46,38
+"STU119","Database Management Systems",44,32
+"STU119","Software Engineering",42,31
+"STU119","Theory of Computation",40,32
+"STU119","R Programming Lab",24,19
+"STU120","Computer Networks",46,37
+"STU120","Database Management Systems",44,27
+"STU120","Software Engineering",42,29
+"STU120","Theory of Computation",40,25
+"STU120","R Programming Lab",24,17
+"STU121","Computer Networks",46,44
+"STU121","Database Management Systems",44,44
+"STU121","Software Engineering",42,38
+"STU121","Theory of Computation",40,40
+"STU121","R Programming Lab",24,24
+"STU122","Computer Networks",46,39
+"STU122","Database Management Systems",44,38
+"STU122","Software Engineering",42,34
+"STU122","Theory of Computation",40,33
+"STU122","R Programming Lab",24,17
+"STU123","Computer Networks",46,33
+"STU123","Database Management Systems",44,33
+"STU123","Software Engineering",42,29
+"STU123","Theory of Computation",40,32
+"STU123","R Programming Lab",24,18
+"STU124","Computer Networks",46,31
+"STU124","Database Management Systems",44,32
+"STU124","Software Engineering",42,32
+"STU124","Theory of Computation",40,29
+"STU124","R Programming Lab",24,18
+"STU125","Computer Networks",46,46
+"STU125","Database Management Systems",44,39
+"STU125","Software Engineering",42,29
+"STU125","Theory of Computation",40,34
+"STU125","R Programming Lab",24,22
+"STU126","Computer Networks",46,39
+"STU126","Database Management Systems",44,37
+"STU126","Software Engineering",42,37
+"STU126","Theory of Computation",40,33
+"STU126","R Programming Lab",24,22
+"STU127","Computer Networks",46,38
+"STU127","Database Management Systems",44,32
+"STU127","Software Engineering",42,29
+"STU127","Theory of Computation",40,28
+"STU127","R Programming Lab",24,20
+"STU128","Computer Networks",46,46
+"STU128","Database Management Systems",44,40
+"STU128","Software Engineering",42,40
+"STU128","Theory of Computation",40,36
+"STU128","R Programming Lab",24,19
+"STU129","Computer Networks",46,27
+"STU129","Database Management Systems",44,29
+"STU129","Software Engineering",42,30
+"STU129","Theory of Computation",40,24
+"STU129","R Programming Lab",24,15
+"STU130","Computer Networks",46,34
+"STU130","Database Management Systems",44,27
+"STU130","Software Engineering",42,27
+"STU130","Theory of Computation",40,24
+"STU130","R Programming Lab",24,15
+"STU131","Computer Networks",46,41
+"STU131","Database Management Systems",44,44
+"STU131","Software Engineering",42,38
+"STU131","Theory of Computation",40,32
+"STU131","R Programming Lab",24,22
+"STU132","Computer Networks",46,37
+"STU132","Database Management Systems",44,31
+"STU132","Software Engineering",42,32
+"STU132","Theory of Computation",40,35
+"STU132","R Programming Lab",24,19
+"STU133","Computer Networks",46,35
+"STU133","Database Management Systems",44,27
+"STU133","Software Engineering",42,31
+"STU133","Theory of Computation",40,29
+"STU133","R Programming Lab",24,16
+"STU134","Computer Networks",46,28
+"STU134","Database Management Systems",44,32
+"STU134","Software Engineering",42,33
+"STU134","Theory of Computation",40,28
+"STU134","R Programming Lab",24,16
+"STU135","Computer Networks",46,37
+"STU135","Database Management Systems",44,37
+"STU135","Software Engineering",42,39
+"STU135","Theory of Computation",40,37
+"STU135","R Programming Lab",24,24
+"STU136","Computer Networks",46,34
+"STU136","Database Management Systems",44,39
+"STU136","Software Engineering",42,38
+"STU136","Theory of Computation",40,35
+"STU136","R Programming Lab",24,19
+"STU137","Computer Networks",46,31
+"STU137","Database Management Systems",44,31
+"STU137","Software Engineering",42,32
+"STU137","Theory of Computation",40,27
+"STU137","R Programming Lab",24,16
+"STU138","Computer Networks",46,29
+"STU138","Database Management Systems",44,22
+"STU138","Software Engineering",42,33
+"STU138","Theory of Computation",40,25
+"STU138","R Programming Lab",24,14
+"STU139","Computer Networks",46,32
+"STU139","Database Management Systems",44,31
+"STU139","Software Engineering",42,31
+"STU139","Theory of Computation",40,28
+"STU139","R Programming Lab",24,17
+"STU140","Computer Networks",46,41
+"STU140","Database Management Systems",44,44
+"STU140","Software Engineering",42,38
+"STU140","Theory of Computation",40,38
+"STU140","R Programming Lab",24,21
+"STU141","Computer Networks",46,43
+"STU141","Database Management Systems",44,36
+"STU141","Software Engineering",42,37
+"STU141","Theory of Computation",40,39
+"STU141","R Programming Lab",24,22
+"STU142","Computer Networks",46,36
+"STU142","Database Management Systems",44,32
+"STU142","Software Engineering",42,31
+"STU142","Theory of Computation",40,35
+"STU142","R Programming Lab",24,20
+"STU143","Computer Networks",46,41
+"STU143","Database Management Systems",44,42
+"STU143","Software Engineering",42,41
+"STU143","Theory of Computation",40,35
+"STU143","R Programming Lab",24,24
+"STU144","Computer Networks",46,43
+"STU144","Database Management Systems",44,41
+"STU144","Software Engineering",42,39
+"STU144","Theory of Computation",40,40
+"STU144","R Programming Lab",24,21
+"STU145","Computer Networks",46,44
+"STU145","Database Management Systems",44,44
+"STU145","Software Engineering",42,42
+"STU145","Theory of Computation",40,40
+"STU145","R Programming Lab",24,24
+"STU146","Computer Networks",46,45
+"STU146","Database Management Systems",44,35
+"STU146","Software Engineering",42,30
+"STU146","Theory of Computation",40,36
+"STU146","R Programming Lab",24,19
+"STU147","Computer Networks",46,26
+"STU147","Database Management Systems",44,30
+"STU147","Software Engineering",42,27
+"STU147","Theory of Computation",40,25
+"STU147","R Programming Lab",24,17
+"STU148","Computer Networks",46,33
+"STU148","Database Management Systems",44,31
+"STU148","Software Engineering",42,33
+"STU148","Theory of Computation",40,31
+"STU148","R Programming Lab",24,18
+"STU149","Computer Networks",46,29
+"STU149","Database Management Systems",44,25
+"STU149","Software Engineering",42,23
+"STU149","Theory of Computation",40,20
+"STU149","R Programming Lab",24,17
+"STU150","Computer Networks",46,39
+"STU150","Database Management Systems",44,42
+"STU150","Software Engineering",42,42
+"STU150","Theory of Computation",40,40
+"STU150","R Programming Lab",24,23

@@ -1,0 +1,29 @@
+# R / RStudio
+.Rproj.user/
+.Rhistory
+.RData
+.Ruserdata
+
+# Secrets - NEVER commit these
+.Renviron
+*.env
+
+# Local database (contains password hashes and student data)
+database/*.sqlite
+database/*.sqlite-wal
+database/*.sqlite-shm
+
+# renv library (renv.lock IS committed)
+renv/library/
+renv/staging/
+
+# Deployment folders
+rsconnect/
+
+# Generated reports
+reports/output/
+
+# OS and temporary files
+.DS_Store
+_to_delete/
+Rplots.pdf

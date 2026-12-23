@@ -1,0 +1,24 @@
+# Copy this file to ".Renviron" (same folder) and change the values.
+# .Renviron is listed in .gitignore, so it is never uploaded to GitHub.
+# Restart R (Session > Restart R) after editing.
+
+# One-click demo login buttons on the login page (set to false for real use)
+DEMO_MODE=true
+
+# Demo account passwords used when the database is created for the first time
+ADMIN_PASSWORD=ChangeMe@2026
+TEACHER_PASSWORD=Teacher@2026
+STUDENT_PASSWORD=Student@2026
+
+# Local database (default)
+DB_DRIVER=sqlite
+DB_PATH=database/app.sqlite
+
+# Cloud database (only for deployment - see docs/deployment.md)
+# DB_DRIVER=postgres
+# PGHOST=your-host.neon.tech
+# PGPORT=5432
+# PGDATABASE=studyscope
+# PGUSER=your_user
+# PGPASSWORD=your_password
+# PGSSLMODE=require

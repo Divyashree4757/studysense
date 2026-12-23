@@ -141,4 +141,3 @@ Students cannot see other students' individual records (privacy). Every permissi
 - Correlation and regression show association, not causation.
 - SQLite is for local use. Free cloud hosts reset local files, so deployment needs the PostgreSQL option (see `docs/deployment.md`). The PostgreSQL code path is written but has not yet been tested against a live cloud database.
 - Session security relies on Shiny's server-side sessions; there is no "remember me" or e-mail password reset.
-# studysense
